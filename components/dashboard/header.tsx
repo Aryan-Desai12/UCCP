@@ -37,7 +37,7 @@ export function DashboardHeader({ onOpenConflicts, conflictCount }: DashboardHea
       {/* Left: Title & Search */}
       <div className="flex items-center gap-4">
         <div>
-          <h1 className="text-lg font-semibold text-foreground">Urban Continuity Coordination</h1>
+          <h1 className="text-lg font-semibold text-foreground">Urban Continuity Coordination Platform</h1>
           <p className="text-xs text-muted-foreground">Real-time infrastructure monitoring</p>
         </div>
       </div>
